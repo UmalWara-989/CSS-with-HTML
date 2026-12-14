@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document 2</title>
+
+    
+    <style>
+        /* Universal Selector */
+        * {
+            color: blue;
+        }
+
+        /* id Selector */
+        #first_heading {
+            color: green;
+        }
+
+        /* class Selector */
+        .text{
+            color: rgb(0, 187, 255);
+        }
+
+        /* group Selector */
+        h3, h4{
+            color: chocolate;
+        }
+
+        /* Descendant Selector */
+        #second p{
+            color: cornflowerblue;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Id -->
+    <h2 id="first_heading">I am Heading</h2>
+
+    <!-- Class -->
+    <p class="text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Recusandae, consequatur.</p>
+    <h4 class="text">I am mini Heading</h4>
+
+    <!-- Group -->
+     <h3>I am Heading 3</h3>
+     <h4>I am Heading 4</h4>
+    
+     <!-- Descendant -->
+      <div id="second">
+        <p>Lorem ipsum dolor sit amet.</p>
+      </div>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+
+</body>
+</html>
