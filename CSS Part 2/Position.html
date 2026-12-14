@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document 12</title>
+</head>
+
+    <!-- CSS Styling -->
+    <style>
+        .d{
+            background-color: antiquewhite;
+            width: 80px;
+            height: 80px;
+            border: 2px solid orangered;
+            margin-top: 10px;
+            text-align: center;
+            /* display: inline-block; */
+        }
+
+        /* Static Postion */
+        #d1{
+            position: static;
+        }
+
+        /* Relative Postion */
+        #d2{
+            position: relative;
+            top: 50px;
+            left: 50px;
+            
+            /* Z-index */
+            z-index: 4;
+        }
+
+        /* Absolute Postion */
+        #d3{
+            position: absolute;
+            top: 70px;
+            left: 90px;
+            z-index: 3;
+        }
+
+        /* Fixed Postion */
+        #d4{
+            position: fixed;
+            /* right: 20px; */
+            left: 30px;
+            z-index: 2;
+        }
+
+    </style>
+    
+<body>
+    <div id="d1" class="d">Static</div>
+    <div id="d2" class="d">Relative</div>
+    <div id="d3" class="d">Absolute</div>
+    <div id="d4" class="d">Fixed</div>
+
+    
+    <div class="d">Random</div>
+    <div class="d">Random</div>
+    <div class="d">Random</div>
+    <div class="d">Random</div>
+    <div class="d">Random</div>
+    <div class="d">Random</div>
+    <div class="d">Random</div>
+    
+</body>
+</html>
